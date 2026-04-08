@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>VELVA TRAVELS</title>
+
+<style>
+body { margin:0; font-family:'Segoe UI',sans-serif; }
+
+/* Header */
+header {
+  background: linear-gradient(45deg,#0d6efd,#00c6ff);
+  color:white; text-align:center; padding:20px;
+}
+.logo { width:110px; }
+.tagline { font-size:18px; }
+
+/* Navbar */
+nav { background:#111; padding:10px; text-align:center; }
+nav a { color:white; margin:10px; text-decoration:none; }
+
+/* Hero */
+.hero {
+  background:url('https://images.unsplash.com/photo-1501785888041-af3ef285b470') center/cover;
+  height:280px; display:flex; justify-content:center; align-items:center;
+  color:white; font-size:26px; text-align:center;
+}
+
+.container { padding:20px; }
+
+/* Vehicles */
+.vehicles { display:flex; flex-wrap:wrap; gap:15px; }
+.vehicle-card { flex:1; min-width:180px; text-align:center; }
+.vehicle-card img { width:100%; border-radius:10px; }
+
+/* Form */
+input, textarea, select {
+  width:100%; padding:10px; margin:8px 0;
+}
+
+/* Button */
+.btn {
+  background:#0d6efd; color:white; padding:12px;
+  border:none; width:100%; border-radius:5px;
+}
+
+/* Map */
+iframe { width:100%; height:250px; border:none; }
+
+/* Footer */
+footer {
+  background:#0d6efd; color:white; text-align:center; padding:15px;
+}
+
+/* Floating Buttons */
+.floating-buttons {
+  position:fixed; bottom:20px; right:20px;
+  display:flex; flex-direction:column; gap:12px;
+}
+.call-btn, .whatsapp-btn {
+  width:55px; height:55px; border-radius:50%;
+  display:flex; align-items:center; justify-content:center;
+}
+.call-btn { background:#007bff; }
+.whatsapp-btn { background:#25D366; }
+</style>
+</head>
+
+<body>
+
+<header>
+ <img src="logo.jpeg" class="logo">
+  <h1>VELVA TRAVELS</h1>
+  <p class="tagline">✨ Safe & Divine ✨</p>
+</header>
+
+<nav>
+  <a href="#">Home</a>
+  <a href="#vehicles">Vehicles</a>
+  <a href="#booking">Booking</a>
+  <a href="#contact">Contact</a>
+</nav>
+
+<div class="hero">
+  Book Your Ride Anywhere in Chennai 🚗
+</div>
+
+<div class="container">
+
+<!-- VEHICLES -->
+<!-- <h2 id="vehicles">Our Vehicles</h2>
+<div class="vehicles">
+  <div class="vehicle-card">
+    <img src="https://images.unsplash.com/photo-1549924231-f129b911e442">
+    <p>4+1 Car (₹12/km)</p>
+  </div>
+  <div class="vehicle-card">
+    <img src="https://images.unsplash.com/photo-1605559424843-9e4c228bf1c2">
+    <p>7+1 Innova (₹16/km)</p>
+  </div>
+  <div class="vehicle-card">
+    <img src="https://images.unsplash.com/photo-1583267746897-2cf415887172">
+    <p>9+1 Tempo Traveller (₹20/km)</p>
+  </div>
+  <div class="vehicle-card">
+    <img src="https://images.unsplash.com/photo-1570125909232-eb263c188f7e">
+    <p>13+1 Mini Bus (₹25/km)</p>
+  </div>
+  <div class="vehicle-card">
+    <img src="https://images.unsplash.com/photo-1509749837427-ac94a2553d0e">
+    <p>25+1 Bus (₹35/km)</p>
+  </div> -->
+  <div class="vehicles">
+
+  <div class="vehicle-card">
+    <img src="car1.jpg">
+    <p>4+1 Car</p>
+  </div>
+
+  <div class="vehicle-card">
+    <img src="innova.jpg">
+    <p>7+1 Innova </p>
+  </div>
+
+  <div class="vehicle-card">
+    <img src="tempo.jpg">
+    <p>9+1 Tempo Traveller </p>
+  </div>
+
+  <div class="vehicle-card">
+    <img src="minibus.jpg">
+    <p>13+1 Mini Bus </p>
+  </div>
+
+  <div class="vehicle-card">
+    <img src="bus.jpg">
+    <p>25+1 Bus </p>
+  </div>
+
+</div>
+<!-- </div> -->
+
+<!-- BOOKING -->
+<h2 id="booking">Book a Ride</h2>
+<form onsubmit="sendToWhatsApp(); return false;">
+  <input type="text" id="name" placeholder="Your Name" required>
+  <input type="tel" id="phone" placeholder="Phone Number" required>
+
+  <select id="vehicle" required>
+    <option value="">Select Vehicle</option>
+    <option value="4+1 Car">4+1 Car</option>
+    <option value="7+1 Innova">7+1 Innova</option>
+    <option value="9+1 Tempo Traveller">9+1 Tempo Traveller</option>
+    <option value="13+1 Mini Bus">13+1 Mini Bus</option>
+    <option value="25+1 Bus">25+1 Bus</option>
+  </select>
+
+  <input type="text" id="pickup" placeholder="Pickup Location" required>
+  <input type="text" id="drop" placeholder="Drop Location" required>
+  <textarea id="details" placeholder="Additional Details"></textarea>
+
+  <button class="btn">Send Booking via WhatsApp</button>
+</form>
+
+<!-- CONTACT -->
+<h2 id="contact">Contact Us</h2>
+<p>
+Sakthi Nagar, Senthamil Nagar,<br>
+Rajiv Gandhi Nagar, Ramapuram,<br>
+Chennai, Tamil Nadu 600089
+</p>
+
+<p><b>Phone:</b> 9789072100</p>
+
+<h3>Location</h3>
+<a href="https://maps.app.goo.gl/LNHcAWZ6C45bJvyv5" target="_blank">
+  <iframe src="https://maps.google.com/maps?q=VELVA%20TRAVELS%20Ramapuram%20Chennai&output=embed"></iframe>
+</a>
+
+<br><br>
+<a href="https://maps.app.goo.gl/LNHcAWZ6C45bJvyv5" target="_blank" class="btn">
+  Get Directions 📍
+</a>
+
+</div>
+
+<footer>
+  © 2026 VELVA TRAVELS
+</footer>
+
+<!-- FLOATING BUTTONS -->
+<div class="floating-buttons">
+  <a href="tel:09789072100" class="call-btn">
+    <img src="https://cdn-icons-png.flaticon.com/512/597/597177.png" width="28">
+  </a>
+  <a href="https://wa.me/919789072100" target="_blank" class="whatsapp-btn">
+    <img src="https://cdn-icons-png.flaticon.com/512/733/733585.png" width="30">
+  </a>
+</div>
+
+<script>
+function sendToWhatsApp() {
+  let name = document.getElementById("name").value;
+  let phone = document.getElementById("phone").value;
+  let vehicle = document.getElementById("vehicle").value;
+  let pickup = document.getElementById("pickup").value;
+  let drop = document.getElementById("drop").value;
+  let details = document.getElementById("details").value;
+
+  let message = `🚗 Booking Request:%0AName: ${name}%0APhone: ${phone}%0AVehicle: ${vehicle}%0APickup: ${pickup}%0ADrop: ${drop}%0ADetails: ${details}`;
+
+  window.open(`https://wa.me/919789072100?text=${message}`, '_blank');
+}
+</script>
+
+</body>
+</html>
